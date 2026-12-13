@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official E-Resume of Nor Alina Natasha Binti Muzairi - Bachelor of Information Science (Hons.) Content Management, UiTM">
+  <meta name="keywords" content="Nor Alina Natasha Binti Muzairi, E-Resume, Content Management, SI263, UiTM Puncak Perdana, IMS458">
+  <meta name="author" content="Nor Alina Natasha Binti Muzairi">
+  <title>Contact | Nor Alina Natasha Binti Muzairi - E-Resume</title>
+    <link rel="stylesheet" href="https://googleapis.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header>
+    <div class="header-container">
+      <div class="brand-box">
+        <a href="student.html" class="logo-link" title="Click to view Student Assignment Details">NA</a>
+        <div class="header-title">
+          <h1>NOR ALINA NATASHA BINTI MUZAIRI</h1>
+          <p>Recruitment & Academic Inquiries</p>
+        </div>
+      </div>
+      <div class="header-badge">Program: SI263 | UiTM Puncak Perdana</div>
+    </div>
+  </header>
+
+  <nav aria-label="Main Navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Academic Projects</a></li>
+      <li><a href="activities.html">Co-Curricular</a></li>
+      <li><a href="references.html">References</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-wrapper">
+    <aside class="sidebar-card" aria-label="Candidate Quick Profile">
+      <img src="picture/profilealina.jpg" alt="Formal portrait of Alina Binti Muzairi" class="sidebar-photo">
+      <div class="sidebar-name">Nor Alina Natasha Binti Muzairi</div>
+      <div class="sidebar-role">Information Science (Hons.)<br>Content Management (SI263)</div>
+      <ul class="sidebar-info">
+        <li><strong>Campus</strong>UiTM Kampus Puncak Perdana</li>
+        <li><strong>Location</strong>Kajang, Selangor</li>
+        <li><strong>Email</strong>2026105111@student.uitm.edu.my</li>
+        <li><strong>Status</strong>Open for Internship</li>
+      </ul>
+      <div class="sidebar-actions no-print">
+        <button type="button" onclick="printResume()" class="btn btn-sky">Print / Save Resume (PDF)</button>
+        <a href="contact.html" class="btn btn-sidebar-outline">Contact Me</a>
+      </div>
+    </aside>
+    <main>
+      <section class="card">
+        <h2>Contact Information</h2>
+        <p>I welcome internship opportunities, project collaborations, and recruitment inquiries. You may reach me directly via email or submit the form below:</p>
+        <table>
+          <tbody>
+            <tr>
+              <th style="width: 30%;">Full Name</th>
+              <td>Nor Alina Natasha Binti Muzairi</td>
+            </tr>
+            <tr>
+              <th>University Email</th>
+              <td><a href="mailto:2026105111@student.uitm.edu.my">2026105111@student.uitm.edu.my</a></td>
+            </tr>
+            <tr>
+              <th>Campus Location</th>
+              <td>UiTM Kampus Puncak Perdana, 40150 Shah Alam, Selangor</td>
+            </tr>
+            <tr>
+              <th>Residential Area</th>
+              <td>Kajang, Selangor, Malaysia</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="card">
+        <h2>Direct Inquiry Form</h2>
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="senderName">Your Name / Recruiter Name *</label>
+            <input type="text" id="senderName" name="senderName" placeholder="Enter your full name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="senderEmail">Email Address *</label>
+            <input type="email" id="senderEmail" name="senderEmail" placeholder="name@organization.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="inquiryType">Purpose of Contact</label>
+            <select id="inquiryType" name="inquiryType">
+              <option value="internship">Industrial Training / Internship Placement</option>
+              <option value="interview">Interview Invitation</option>
+              <option value="academic">Academic / Project Inquiry</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message or placement details here..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <button type="reset" class="btn btn-outline">Reset</button>
+          <p id="formFeedback" style="margin-top: 12px; font-weight: 600;"></p>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <div class="footer-container">
+      <div>
+        <p>&copy; 2026 Nor Alina Natasha Binti Muzairi (2026105111). All Rights Reserved.</p>
+        <p>Best viewed on Google Chrome / Microsoft Edge at 1920&times;1080 resolution.</p>
+        <div class="footer-links">
+          <a href="student.html">Student Details (IMS458)</a>
+          <a href="projects.html">Academic Projects</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <button type="button" onclick="scrollToTop()" class="back-to-top">Back to Top &uarr;</button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
